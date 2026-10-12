@@ -1,4 +1,5 @@
-Welcome to the fedora44-kde-gaming-1.0.0-first wiki!
+[text](cd /workspace/artifacts/overdone_-dry_run
+python3 -m master.pytorch_analyzer --dry-run)Welcome to the fedora44-kde-gaming-1.0.0-first wiki!
 hello
 
 
